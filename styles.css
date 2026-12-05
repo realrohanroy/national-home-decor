@@ -263,9 +263,9 @@ address{font-style:normal;color:var(--p-muted);margin-bottom:20px}
 }
 @media (max-width:760px){
 }
-.callrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:28px 0 24px}
-.callrow p{color:var(--p-muted)}
-.callrow .link{color:var(--p-ink);display:inline-flex;min-height:44px;align-items:center;background-position:0 calc(100% - 10px)}
+.callrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:28px 0 12px}
+.callrow__note{color:var(--p-muted);margin:0 0 24px}
+@media (max-width:560px){.callrow .btn{flex:1 1 100%;justify-content:center}}
 
 /* Process: steps beside a finished job */
 .process__grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
